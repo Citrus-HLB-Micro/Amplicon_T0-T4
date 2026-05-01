@@ -1,0 +1,979 @@
+ERROR: sample S-T0-CCC1_r1 has an underscore, this will cause amptk problems
+ERROR: sample S-T0-CCC1_r2 has an underscore, this will cause amptk problems
+ERROR: sample S-T0-CCC2_r1 has an underscore, this will cause amptk problems
+ERROR: sample S-T0-CCC2_r2 has an underscore, this will cause amptk problems
+ERROR: sample S-T0-CCC3_r1 has an underscore, this will cause amptk problems
+ERROR: sample S-T0-CCC3_r2 has an underscore, this will cause amptk problems
+ERROR: sample S-T0-CCC4_r1 has an underscore, this will cause amptk problems
+ERROR: sample S-T0-CCC4_r2 has an underscore, this will cause amptk problems
+ERROR: sample S-T0-CCC5_r1 has an underscore, this will cause amptk problems
+ERROR: sample S-T0-CCC5_r2 has an underscore, this will cause amptk problems
+NOTICE: Skipping Z-T3-CGH2 ITS CA, empty R1/R2
+ERROR: sample Neg_D02 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D06 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D05 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Pos_D05 or Pos-Pool2-D05 missing in ITS
+ERROR: sample Pos_D06 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Pos_D06 or Pos-Pool2-D06 missing in ITS
+ERROR: sample NAA_D01 has an underscore, this will cause amptk problems
+ERROR: sample NAA_D02 has an underscore, this will cause amptk problems
+ERROR: sample NAA_D03 has an underscore, this will cause amptk problems
+ERROR: sample NAA_D04 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D03 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D07 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D09 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D11 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D01 has an underscore, this will cause amptk problems
+NOTICE: Skipping control Pos_D01, empty R1/R2
+MINOR WARNING: Control pool Pos_D01 or Pos-Pool1-D01 missing in ITS
+ERROR: sample Pos_D02 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D07 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D10 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D01 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D10 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D08 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D11 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D04 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D05 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D08 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D12 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D13 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D03 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D04 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D09 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Neg-5-1 or Neg-Pool5-5-1 missing in ITS
+MINOR WARNING: Control pool Neg-5-11 or Neg-Pool5-5-11 missing in ITS
+MINOR WARNING: Control pool Neg-5-13 or Neg-Pool5-5-13 missing in ITS
+MINOR WARNING: Control pool Neg-5-15 or Neg-Pool5-5-15 missing in ITS
+MINOR WARNING: Control pool Neg-5-16 or Neg-Pool5-5-16 missing in ITS
+MINOR WARNING: Control pool Neg-5-17 or Neg-Pool5-5-17 missing in ITS
+MINOR WARNING: Control pool Neg-5-18 or Neg-Pool5-5-18 missing in ITS
+MINOR WARNING: Control pool Neg-5-19 or Neg-Pool5-5-19 missing in ITS
+MINOR WARNING: Control pool Neg-5-20 or Neg-Pool5-5-20 missing in ITS
+MINOR WARNING: Control pool Neg-5-21 or Neg-Pool5-5-21 missing in ITS
+MINOR WARNING: Control pool Neg-5-22 or Neg-Pool5-5-22 missing in ITS
+MINOR WARNING: Control pool Neg-5-23 or Neg-Pool5-5-23 missing in ITS
+NOTICE: Skipping control Neg-5-24, empty R1/R2
+MINOR WARNING: Control pool Neg-5-24 or Neg-Pool5-5-24 missing in ITS
+NOTICE: Skipping control Neg-5-27, empty R1/R2
+MINOR WARNING: Control pool Neg-5-27 or Neg-Pool5-5-27 missing in ITS
+NOTICE: Skipping control Neg-5-28, empty R1/R2
+MINOR WARNING: Control pool Neg-5-28 or Neg-Pool5-5-28 missing in ITS
+NOTICE: Skipping control Neg-5-29, empty R1/R2
+MINOR WARNING: Control pool Neg-5-29 or Neg-Pool5-5-29 missing in ITS
+MINOR WARNING: Control pool Neg-5-3 or Neg-Pool5-5-3 missing in ITS
+MINOR WARNING: Control pool Neg-5-33 or Neg-Pool5-5-33 missing in ITS
+MINOR WARNING: Control pool Neg-5-34 or Neg-Pool5-5-34 missing in ITS
+MINOR WARNING: Control pool Neg-5-35 or Neg-Pool5-5-35 missing in ITS
+NOTICE: Skipping control Neg-5-40, empty R1/R2
+MINOR WARNING: Control pool Neg-5-40 or Neg-Pool5-5-40 missing in ITS
+MINOR WARNING: Control pool Neg-5-5 or Neg-Pool5-5-5 missing in ITS
+MINOR WARNING: Control pool Neg-5-7 or Neg-Pool5-5-7 missing in ITS
+MINOR WARNING: Control pool Neg-5-9 or Neg-Pool5-5-9 missing in ITS
+NOTICE: Skipping control Neg-6-03, empty R1/R2
+MINOR WARNING: Control pool Neg-6-03 or Neg-Pool6-6-03 missing in ITS
+NOTICE: Skipping control Neg-6-04, empty R1/R2
+MINOR WARNING: Control pool Neg-6-04 or Neg-Pool6-6-04 missing in ITS
+NOTICE: Skipping control Neg-6-08, empty R1/R2
+MINOR WARNING: Control pool Neg-6-08 or Neg-Pool6-6-08 missing in ITS
+NOTICE: Skipping control Neg-6-11, empty R1/R2
+MINOR WARNING: Control pool Neg-6-11 or Neg-Pool6-6-11 missing in ITS
+MINOR WARNING: Control pool Neg-6-26 or Neg-Pool6-6-26 missing in ITS
+MINOR WARNING: Control pool Neg-6-27 or Neg-Pool6-6-27 missing in ITS
+MINOR WARNING: Control pool Neg-6-28 or Neg-Pool6-6-28 missing in ITS
+MINOR WARNING: Control pool Neg-6-29 or Neg-Pool6-6-29 missing in ITS
+MINOR WARNING: Control pool Neg-6-30 or Neg-Pool6-6-30 missing in ITS
+MINOR WARNING: Control pool Neg-6-31 or Neg-Pool6-6-31 missing in ITS
+MINOR WARNING: Control pool Neg-6-32 or Neg-Pool6-6-32 missing in ITS
+MINOR WARNING: Control pool Neg-6-33 or Neg-Pool6-6-33 missing in ITS
+MINOR WARNING: Control pool Neg-6-34 or Neg-Pool6-6-34 missing in ITS
+MINOR WARNING: Control pool Neg-6-35 or Neg-Pool6-6-35 missing in ITS
+MINOR WARNING: Control pool Neg-6-36 or Neg-Pool6-6-36 missing in ITS
+MINOR WARNING: Control pool Neg-6-37 or Neg-Pool6-6-37 missing in ITS
+MINOR WARNING: Control pool Neg-6-38 or Neg-Pool6-6-38 missing in ITS
+MINOR WARNING: Control pool Neg-6-39 or Neg-Pool6-6-39 missing in ITS
+MINOR WARNING: Control pool Neg-6-40 or Neg-Pool6-6-40 missing in ITS
+MINOR WARNING: Control pool Neg-6-41 or Neg-Pool6-6-41 missing in ITS
+MINOR WARNING: Control pool Neg-6-42 or Neg-Pool6-6-42 missing in ITS
+MINOR WARNING: Control pool Neg-6-43 or Neg-Pool6-6-43 missing in ITS
+MINOR WARNING: Control pool Neg-6-44 or Neg-Pool6-6-44 missing in ITS
+MINOR WARNING: Control pool Neg-6-45 or Neg-Pool6-6-45 missing in ITS
+MINOR WARNING: Control pool Neg-6-46 or Neg-Pool6-6-46 missing in ITS
+MINOR WARNING: Control pool Neg-6-47 or Neg-Pool6-6-47 missing in ITS
+MINOR WARNING: Control pool Neg-6-48 or Neg-Pool6-6-48 missing in ITS
+MINOR WARNING: Control pool Neg-6-49 or Neg-Pool6-6-49 missing in ITS
+MINOR WARNING: Control pool Neg-6-50 or Neg-Pool6-6-50 missing in ITS
+MINOR WARNING: Control pool Pos-5-1 or Pos-Pool5-5-1 missing in ITS
+MINOR WARNING: Control pool Pos-5-3 or Pos-Pool5-5-3 missing in ITS
+MINOR WARNING: Control pool Pos-5-5 or Pos-Pool5-5-5 missing in ITS
+MINOR WARNING: Control pool Pos-5-7 or Pos-Pool5-5-7 missing in ITS
+MINOR WARNING: Control pool Pos-5-8 or Pos-Pool5-5-8 missing in ITS
+MINOR WARNING: Control pool Pos-5-9 or Pos-Pool5-5-9 missing in ITS
+MINOR WARNING: Control pool Pos-6-05 or Pos-Pool6-6-05 missing in ITS
+MINOR WARNING: Control pool Pos-6-06 or Pos-Pool6-6-06 missing in ITS
+MINOR WARNING: Control pool Pos-6-07 or Pos-Pool6-6-07 missing in ITS
+MINOR WARNING: Control pool Pos-6-08 or Pos-Pool6-6-08 missing in ITS
+MINOR WARNING: Control pool Neg-7-1 or Neg-Pool7-7-1 missing in ITS
+MINOR WARNING: Control pool Neg-7-13 or Neg-Pool7-7-13 missing in ITS
+MINOR WARNING: Control pool Neg-7-14 or Neg-Pool7-7-14 missing in ITS
+NOTICE: Skipping control Neg-7-15, empty R1/R2
+MINOR WARNING: Control pool Neg-7-15 or Neg-Pool7-7-15 missing in ITS
+MINOR WARNING: Control pool Neg-7-17 or Neg-Pool7-7-17 missing in ITS
+MINOR WARNING: Control pool Neg-7-18 or Neg-Pool7-7-18 missing in ITS
+MINOR WARNING: Control pool Neg-7-19 or Neg-Pool7-7-19 missing in ITS
+MINOR WARNING: Control pool Neg-7-2 or Neg-Pool7-7-2 missing in ITS
+MINOR WARNING: Control pool Neg-7-20 or Neg-Pool7-7-20 missing in ITS
+MINOR WARNING: Control pool Neg-7-25 or Neg-Pool7-7-25 missing in ITS
+MINOR WARNING: Control pool Neg-7-26 or Neg-Pool7-7-26 missing in ITS
+NOTICE: Skipping control Neg-7-28, empty R1/R2
+MINOR WARNING: Control pool Neg-7-28 or Neg-Pool7-7-28 missing in ITS
+MINOR WARNING: Control pool Neg-7-29 or Neg-Pool7-7-29 missing in ITS
+MINOR WARNING: Control pool Neg-7-3 or Neg-Pool7-7-3 missing in ITS
+MINOR WARNING: Control pool Neg-7-31 or Neg-Pool7-7-31 missing in ITS
+NOTICE: Skipping control Neg-7-32, empty R1/R2
+MINOR WARNING: Control pool Neg-7-32 or Neg-Pool7-7-32 missing in ITS
+MINOR WARNING: Control pool Neg-7-33 or Neg-Pool7-7-33 missing in ITS
+MINOR WARNING: Control pool Neg-7-35 or Neg-Pool7-7-35 missing in ITS
+MINOR WARNING: Control pool Neg-7-37 or Neg-Pool7-7-37 missing in ITS
+MINOR WARNING: Control pool Neg-7-39 or Neg-Pool7-7-39 missing in ITS
+MINOR WARNING: Control pool Neg-7-4 or Neg-Pool7-7-4 missing in ITS
+NOTICE: Skipping control Neg-7-40, empty R1/R2
+MINOR WARNING: Control pool Neg-7-40 or Neg-Pool7-7-40 missing in ITS
+MINOR WARNING: Control pool Neg-7-41 or Neg-Pool7-7-41 missing in ITS
+MINOR WARNING: Control pool Neg-7-43 or Neg-Pool7-7-43 missing in ITS
+MINOR WARNING: Control pool Neg-7-45 or Neg-Pool7-7-45 missing in ITS
+MINOR WARNING: Control pool Neg-7-47 or Neg-Pool7-7-47 missing in ITS
+MINOR WARNING: Control pool Neg-7-49 or Neg-Pool7-7-49 missing in ITS
+MINOR WARNING: Control pool Neg-7-5 or Neg-Pool7-7-5 missing in ITS
+MINOR WARNING: Control pool Neg-7-51 or Neg-Pool7-7-51 missing in ITS
+MINOR WARNING: Control pool Neg-7-53 or Neg-Pool7-7-53 missing in ITS
+MINOR WARNING: Control pool Neg-7-54 or Neg-Pool7-7-54 missing in ITS
+MINOR WARNING: Control pool Neg-7-6 or Neg-Pool7-7-6 missing in ITS
+MINOR WARNING: Control pool Pos-7-1 or Pos-Pool7-7-1 missing in ITS
+MINOR WARNING: Control pool Pos-7-13 or Pos-Pool7-7-13 missing in ITS
+NOTICE: Skipping control Pos-7-14, empty R1/R2
+MINOR WARNING: Control pool Pos-7-14 or Pos-Pool7-7-14 missing in ITS
+MINOR WARNING: Control pool Pos-7-15 or Pos-Pool7-7-15 missing in ITS
+MINOR WARNING: Control pool Pos-7-17 or Pos-Pool7-7-17 missing in ITS
+MINOR WARNING: Control pool Pos-7-2 or Pos-Pool7-7-2 missing in ITS
+MINOR WARNING: Control pool Pos-7-3 or Pos-Pool7-7-3 missing in ITS
+MINOR WARNING: Control pool Pos-7-7 or Pos-Pool7-7-7 missing in ITS
+MINOR WARNING: Control pool Pos-7-8 or Pos-Pool7-7-8 missing in ITS
+MINOR WARNING: Control pool Pos-7-9 or Pos-Pool7-7-9 missing in ITS
+MINOR WARNING: Control pool Pos-8-1 or  missing in ITS
+MINOR WARNING: Control pool Pos-8-2 or  missing in ITS
+MINOR WARNING: Control pool Pos-8-3 or  missing in ITS
+MINOR WARNING: Control pool Pos-8-4 or  missing in ITS
+ERROR: sample Neg_D14 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D15 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P01 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Neg_P01 or Neg-Pool1-P01 missing in ITS
+ERROR: sample Neg_P02 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P03 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P04 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P05 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P06 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Neg_P06 or Neg-Pool1-P06 missing in ITS
+ERROR: sample Neg_P07 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P08 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P09 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P10 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P11 has an underscore, this will cause amptk problems
+NOTICE: Skipping control Neg_P11, empty R1/R2
+MINOR WARNING: Control pool Neg_P11 or Neg-Pool3-P11 missing in ITS
+ERROR: sample Neg_P12 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P13c has an underscore, this will cause amptk problems
+ERROR: sample Neg_P14 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P15 has an underscore, this will cause amptk problems
+NOTICE: Skipping control Neg_P15, empty R1/R2
+MINOR WARNING: Control pool Neg_P15 or Neg-Pool3-P15 missing in ITS
+ERROR: sample Neg_P16 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P17 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Neg-5-36 or Neg-Pool5-5-36 missing in ITS
+MINOR WARNING: Control pool Neg-5-41 or Neg-Pool5-5-41 missing in ITS
+MINOR WARNING: Control pool Neg-9-1 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-10 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-11 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-12 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-13 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-14 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-15 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-16 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-17 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-18 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-2 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-3 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-4 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-5 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-6 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-7 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-8 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-9 or  missing in ITS
+ERROR: sample Pos_D02_2 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Pos_D02_2 or Pos-Pool4-D02_2 missing in ITS
+ERROR: sample Pos_D03_2 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Pos_D03_2 or Pos-Pool3-D03_2 missing in ITS
+ERROR: sample Pos_D05_2 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Pos_D05_2 or Pos-Pool2-D05-2 missing in ITS
+ERROR: sample Pos_D05_3 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Pos_D05_3 or Pos-Pool4-D05_3 missing in ITS
+ERROR: sample Pos_D06_2 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Pos_D06_2 or Pos-Pool4-D06_2 missing in ITS
+ERROR: sample Pos_D09_2 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D11_2 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D11_3 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D11_4 has an underscore, this will cause amptk problems
+NOTICE: Skipping control Pos_D11_4, empty R1/R2
+MINOR WARNING: Control pool Pos_D11_4 or Pos-Pool3-D11-4 missing in ITS
+MINOR WARNING: Control pool Pos-9-1 or  missing in ITS
+MINOR WARNING: Control pool Pos-9-2 or  missing in ITS
+MINOR WARNING: Control pool Pos-9-3 or  missing in ITS
+MINOR WARNING: Control pool Pos-9-4 or  missing in ITS
+MINOR WARNING: Control pool Pos-9-5 or  missing in ITS
+MINOR WARNING: Control pool Pos-9-6 or  missing in ITS
+MINOR WARNING: Control pool Pos-9-7 or  missing in ITS
+MINOR WARNING: Control pool Pos-9-8 or  missing in ITS
+ERROR: cannot find Z-T3-CGH2 CA ITS in used_samples.
+NOTICE: Skipping R-T0-D072 ITS FL, empty R1/R2
+NOTICE: Skipping R-T0-LB031 ITS FL, empty R1/R2
+NOTICE: Skipping L-T1-D031 ITS FL, empty R1/R2
+ERROR: Missing files for sample L-T1-SW51 marker ITS in region FL
+  notfound  ITS/L-T1-SW51_NoCode_L001_R1_001.fastq.gz
+  notfound  ITS/L-T1-SW51_NoCode_L001_R2_001.fastq.gz
+  notfound  ITS/L-T1-SW51_NoCode_L001_R1_001.fastq.gz
+  notfound  ITS/L-T1-SW51_NoCode_L001_R2_001.fastq.gz
+ERROR: Missing files for sample S-T1-D012 marker ITS in region FL
+  notfound  ITS/S-T1-D012_NoCode_L001_R1_001.fastq.gz
+  notfound  ITS/S-T1-D012_NoCode_L001_R2_001.fastq.gz
+  notfound  ITS/_NoCode_L001_R1_001.fastq.gz
+  notfound  ITS/_NoCode_L001_R2_001.fastq.gz
+NOTICE: Skipping S-T2-D141 ITS FL, empty R1/R2
+NOTICE: Skipping Z-T2-S22 ITS FL, empty R1/R2
+NOTICE: Skipping Z-T2-S41 ITS FL, empty R1/R2
+NOTICE: Skipping Z-T2-S52 ITS FL, empty R1/R2
+NOTICE: Skipping L-T3-LB052 ITS FL, empty R1/R2
+ERROR: Missing files for sample L-T3-LB102 marker ITS in region FL
+  notfound  ITS/L-T3-LB102_NoCode_L001_R1_001.fastq.gz
+  notfound  ITS/L-T3-LB102_NoCode_L001_R2_001.fastq.gz
+  notfound  ITS/L-T3-LB102_NoCode_L001_R1_001.fastq.gz
+  notfound  ITS/L-T3-LB102_NoCode_L001_R2_001.fastq.gz
+ERROR: sample Neg_D02 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D06 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D05 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Pos_D05 or Pos-Pool2-D05 missing in ITS
+ERROR: sample Pos_D06 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Pos_D06 or Pos-Pool2-D06 missing in ITS
+ERROR: sample NAA_D01 has an underscore, this will cause amptk problems
+ERROR: sample NAA_D02 has an underscore, this will cause amptk problems
+ERROR: sample NAA_D03 has an underscore, this will cause amptk problems
+ERROR: sample NAA_D04 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D03 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D07 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D09 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D11 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D01 has an underscore, this will cause amptk problems
+NOTICE: Skipping control Pos_D01, empty R1/R2
+MINOR WARNING: Control pool Pos_D01 or Pos-Pool1-D01 missing in ITS
+ERROR: sample Pos_D02 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D07 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D10 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D01 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D10 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D08 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D11 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D04 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D05 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D08 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D12 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D13 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D03 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D04 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D09 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Neg-5-1 or Neg-Pool5-5-1 missing in ITS
+MINOR WARNING: Control pool Neg-5-11 or Neg-Pool5-5-11 missing in ITS
+MINOR WARNING: Control pool Neg-5-13 or Neg-Pool5-5-13 missing in ITS
+MINOR WARNING: Control pool Neg-5-15 or Neg-Pool5-5-15 missing in ITS
+MINOR WARNING: Control pool Neg-5-16 or Neg-Pool5-5-16 missing in ITS
+MINOR WARNING: Control pool Neg-5-17 or Neg-Pool5-5-17 missing in ITS
+MINOR WARNING: Control pool Neg-5-18 or Neg-Pool5-5-18 missing in ITS
+MINOR WARNING: Control pool Neg-5-19 or Neg-Pool5-5-19 missing in ITS
+MINOR WARNING: Control pool Neg-5-20 or Neg-Pool5-5-20 missing in ITS
+MINOR WARNING: Control pool Neg-5-21 or Neg-Pool5-5-21 missing in ITS
+MINOR WARNING: Control pool Neg-5-22 or Neg-Pool5-5-22 missing in ITS
+MINOR WARNING: Control pool Neg-5-23 or Neg-Pool5-5-23 missing in ITS
+NOTICE: Skipping control Neg-5-24, empty R1/R2
+MINOR WARNING: Control pool Neg-5-24 or Neg-Pool5-5-24 missing in ITS
+NOTICE: Skipping control Neg-5-27, empty R1/R2
+MINOR WARNING: Control pool Neg-5-27 or Neg-Pool5-5-27 missing in ITS
+NOTICE: Skipping control Neg-5-28, empty R1/R2
+MINOR WARNING: Control pool Neg-5-28 or Neg-Pool5-5-28 missing in ITS
+NOTICE: Skipping control Neg-5-29, empty R1/R2
+MINOR WARNING: Control pool Neg-5-29 or Neg-Pool5-5-29 missing in ITS
+MINOR WARNING: Control pool Neg-5-3 or Neg-Pool5-5-3 missing in ITS
+MINOR WARNING: Control pool Neg-5-33 or Neg-Pool5-5-33 missing in ITS
+MINOR WARNING: Control pool Neg-5-34 or Neg-Pool5-5-34 missing in ITS
+MINOR WARNING: Control pool Neg-5-35 or Neg-Pool5-5-35 missing in ITS
+NOTICE: Skipping control Neg-5-40, empty R1/R2
+MINOR WARNING: Control pool Neg-5-40 or Neg-Pool5-5-40 missing in ITS
+MINOR WARNING: Control pool Neg-5-5 or Neg-Pool5-5-5 missing in ITS
+MINOR WARNING: Control pool Neg-5-7 or Neg-Pool5-5-7 missing in ITS
+MINOR WARNING: Control pool Neg-5-9 or Neg-Pool5-5-9 missing in ITS
+NOTICE: Skipping control Neg-6-03, empty R1/R2
+MINOR WARNING: Control pool Neg-6-03 or Neg-Pool6-6-03 missing in ITS
+NOTICE: Skipping control Neg-6-04, empty R1/R2
+MINOR WARNING: Control pool Neg-6-04 or Neg-Pool6-6-04 missing in ITS
+NOTICE: Skipping control Neg-6-08, empty R1/R2
+MINOR WARNING: Control pool Neg-6-08 or Neg-Pool6-6-08 missing in ITS
+NOTICE: Skipping control Neg-6-11, empty R1/R2
+MINOR WARNING: Control pool Neg-6-11 or Neg-Pool6-6-11 missing in ITS
+MINOR WARNING: Control pool Neg-6-26 or Neg-Pool6-6-26 missing in ITS
+MINOR WARNING: Control pool Neg-6-27 or Neg-Pool6-6-27 missing in ITS
+MINOR WARNING: Control pool Neg-6-28 or Neg-Pool6-6-28 missing in ITS
+MINOR WARNING: Control pool Neg-6-29 or Neg-Pool6-6-29 missing in ITS
+MINOR WARNING: Control pool Neg-6-30 or Neg-Pool6-6-30 missing in ITS
+MINOR WARNING: Control pool Neg-6-31 or Neg-Pool6-6-31 missing in ITS
+MINOR WARNING: Control pool Neg-6-32 or Neg-Pool6-6-32 missing in ITS
+MINOR WARNING: Control pool Neg-6-33 or Neg-Pool6-6-33 missing in ITS
+MINOR WARNING: Control pool Neg-6-34 or Neg-Pool6-6-34 missing in ITS
+MINOR WARNING: Control pool Neg-6-35 or Neg-Pool6-6-35 missing in ITS
+MINOR WARNING: Control pool Neg-6-36 or Neg-Pool6-6-36 missing in ITS
+MINOR WARNING: Control pool Neg-6-37 or Neg-Pool6-6-37 missing in ITS
+MINOR WARNING: Control pool Neg-6-38 or Neg-Pool6-6-38 missing in ITS
+MINOR WARNING: Control pool Neg-6-39 or Neg-Pool6-6-39 missing in ITS
+MINOR WARNING: Control pool Neg-6-40 or Neg-Pool6-6-40 missing in ITS
+MINOR WARNING: Control pool Neg-6-41 or Neg-Pool6-6-41 missing in ITS
+MINOR WARNING: Control pool Neg-6-42 or Neg-Pool6-6-42 missing in ITS
+MINOR WARNING: Control pool Neg-6-43 or Neg-Pool6-6-43 missing in ITS
+MINOR WARNING: Control pool Neg-6-44 or Neg-Pool6-6-44 missing in ITS
+MINOR WARNING: Control pool Neg-6-45 or Neg-Pool6-6-45 missing in ITS
+MINOR WARNING: Control pool Neg-6-46 or Neg-Pool6-6-46 missing in ITS
+MINOR WARNING: Control pool Neg-6-47 or Neg-Pool6-6-47 missing in ITS
+MINOR WARNING: Control pool Neg-6-48 or Neg-Pool6-6-48 missing in ITS
+MINOR WARNING: Control pool Neg-6-49 or Neg-Pool6-6-49 missing in ITS
+MINOR WARNING: Control pool Neg-6-50 or Neg-Pool6-6-50 missing in ITS
+MINOR WARNING: Control pool Pos-5-1 or Pos-Pool5-5-1 missing in ITS
+MINOR WARNING: Control pool Pos-5-3 or Pos-Pool5-5-3 missing in ITS
+MINOR WARNING: Control pool Pos-5-5 or Pos-Pool5-5-5 missing in ITS
+MINOR WARNING: Control pool Pos-5-7 or Pos-Pool5-5-7 missing in ITS
+MINOR WARNING: Control pool Pos-5-8 or Pos-Pool5-5-8 missing in ITS
+MINOR WARNING: Control pool Pos-5-9 or Pos-Pool5-5-9 missing in ITS
+MINOR WARNING: Control pool Pos-6-05 or Pos-Pool6-6-05 missing in ITS
+MINOR WARNING: Control pool Pos-6-06 or Pos-Pool6-6-06 missing in ITS
+MINOR WARNING: Control pool Pos-6-07 or Pos-Pool6-6-07 missing in ITS
+MINOR WARNING: Control pool Pos-6-08 or Pos-Pool6-6-08 missing in ITS
+MINOR WARNING: Control pool Neg-7-1 or Neg-Pool7-7-1 missing in ITS
+MINOR WARNING: Control pool Neg-7-13 or Neg-Pool7-7-13 missing in ITS
+MINOR WARNING: Control pool Neg-7-14 or Neg-Pool7-7-14 missing in ITS
+NOTICE: Skipping control Neg-7-15, empty R1/R2
+MINOR WARNING: Control pool Neg-7-15 or Neg-Pool7-7-15 missing in ITS
+MINOR WARNING: Control pool Neg-7-17 or Neg-Pool7-7-17 missing in ITS
+MINOR WARNING: Control pool Neg-7-18 or Neg-Pool7-7-18 missing in ITS
+MINOR WARNING: Control pool Neg-7-19 or Neg-Pool7-7-19 missing in ITS
+MINOR WARNING: Control pool Neg-7-2 or Neg-Pool7-7-2 missing in ITS
+MINOR WARNING: Control pool Neg-7-20 or Neg-Pool7-7-20 missing in ITS
+MINOR WARNING: Control pool Neg-7-25 or Neg-Pool7-7-25 missing in ITS
+MINOR WARNING: Control pool Neg-7-26 or Neg-Pool7-7-26 missing in ITS
+NOTICE: Skipping control Neg-7-28, empty R1/R2
+MINOR WARNING: Control pool Neg-7-28 or Neg-Pool7-7-28 missing in ITS
+MINOR WARNING: Control pool Neg-7-29 or Neg-Pool7-7-29 missing in ITS
+MINOR WARNING: Control pool Neg-7-3 or Neg-Pool7-7-3 missing in ITS
+MINOR WARNING: Control pool Neg-7-31 or Neg-Pool7-7-31 missing in ITS
+NOTICE: Skipping control Neg-7-32, empty R1/R2
+MINOR WARNING: Control pool Neg-7-32 or Neg-Pool7-7-32 missing in ITS
+MINOR WARNING: Control pool Neg-7-33 or Neg-Pool7-7-33 missing in ITS
+MINOR WARNING: Control pool Neg-7-35 or Neg-Pool7-7-35 missing in ITS
+MINOR WARNING: Control pool Neg-7-37 or Neg-Pool7-7-37 missing in ITS
+MINOR WARNING: Control pool Neg-7-39 or Neg-Pool7-7-39 missing in ITS
+MINOR WARNING: Control pool Neg-7-4 or Neg-Pool7-7-4 missing in ITS
+NOTICE: Skipping control Neg-7-40, empty R1/R2
+MINOR WARNING: Control pool Neg-7-40 or Neg-Pool7-7-40 missing in ITS
+MINOR WARNING: Control pool Neg-7-41 or Neg-Pool7-7-41 missing in ITS
+MINOR WARNING: Control pool Neg-7-43 or Neg-Pool7-7-43 missing in ITS
+MINOR WARNING: Control pool Neg-7-45 or Neg-Pool7-7-45 missing in ITS
+MINOR WARNING: Control pool Neg-7-47 or Neg-Pool7-7-47 missing in ITS
+MINOR WARNING: Control pool Neg-7-49 or Neg-Pool7-7-49 missing in ITS
+MINOR WARNING: Control pool Neg-7-5 or Neg-Pool7-7-5 missing in ITS
+MINOR WARNING: Control pool Neg-7-51 or Neg-Pool7-7-51 missing in ITS
+MINOR WARNING: Control pool Neg-7-53 or Neg-Pool7-7-53 missing in ITS
+MINOR WARNING: Control pool Neg-7-54 or Neg-Pool7-7-54 missing in ITS
+MINOR WARNING: Control pool Neg-7-6 or Neg-Pool7-7-6 missing in ITS
+MINOR WARNING: Control pool Pos-7-1 or Pos-Pool7-7-1 missing in ITS
+MINOR WARNING: Control pool Pos-7-13 or Pos-Pool7-7-13 missing in ITS
+NOTICE: Skipping control Pos-7-14, empty R1/R2
+MINOR WARNING: Control pool Pos-7-14 or Pos-Pool7-7-14 missing in ITS
+MINOR WARNING: Control pool Pos-7-15 or Pos-Pool7-7-15 missing in ITS
+MINOR WARNING: Control pool Pos-7-17 or Pos-Pool7-7-17 missing in ITS
+MINOR WARNING: Control pool Pos-7-2 or Pos-Pool7-7-2 missing in ITS
+MINOR WARNING: Control pool Pos-7-3 or Pos-Pool7-7-3 missing in ITS
+MINOR WARNING: Control pool Pos-7-7 or Pos-Pool7-7-7 missing in ITS
+MINOR WARNING: Control pool Pos-7-8 or Pos-Pool7-7-8 missing in ITS
+MINOR WARNING: Control pool Pos-7-9 or Pos-Pool7-7-9 missing in ITS
+MINOR WARNING: Control pool Pos-8-1 or  missing in ITS
+MINOR WARNING: Control pool Pos-8-2 or  missing in ITS
+MINOR WARNING: Control pool Pos-8-3 or  missing in ITS
+MINOR WARNING: Control pool Pos-8-4 or  missing in ITS
+ERROR: sample Neg_D14 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D15 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P01 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Neg_P01 or Neg-Pool1-P01 missing in ITS
+ERROR: sample Neg_P02 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P03 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P04 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P05 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P06 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Neg_P06 or Neg-Pool1-P06 missing in ITS
+ERROR: sample Neg_P07 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P08 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P09 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P10 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P11 has an underscore, this will cause amptk problems
+NOTICE: Skipping control Neg_P11, empty R1/R2
+MINOR WARNING: Control pool Neg_P11 or Neg-Pool3-P11 missing in ITS
+ERROR: sample Neg_P12 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P13c has an underscore, this will cause amptk problems
+ERROR: sample Neg_P14 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P15 has an underscore, this will cause amptk problems
+NOTICE: Skipping control Neg_P15, empty R1/R2
+MINOR WARNING: Control pool Neg_P15 or Neg-Pool3-P15 missing in ITS
+ERROR: sample Neg_P16 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P17 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Neg-5-36 or Neg-Pool5-5-36 missing in ITS
+MINOR WARNING: Control pool Neg-5-41 or Neg-Pool5-5-41 missing in ITS
+MINOR WARNING: Control pool Neg-9-1 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-10 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-11 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-12 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-13 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-14 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-15 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-16 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-17 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-18 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-2 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-3 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-4 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-5 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-6 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-7 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-8 or  missing in ITS
+MINOR WARNING: Control pool Neg-9-9 or  missing in ITS
+ERROR: sample Pos_D02_2 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Pos_D02_2 or Pos-Pool4-D02_2 missing in ITS
+ERROR: sample Pos_D03_2 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Pos_D03_2 or Pos-Pool3-D03_2 missing in ITS
+ERROR: sample Pos_D05_2 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Pos_D05_2 or Pos-Pool2-D05-2 missing in ITS
+ERROR: sample Pos_D05_3 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Pos_D05_3 or Pos-Pool4-D05_3 missing in ITS
+ERROR: sample Pos_D06_2 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Pos_D06_2 or Pos-Pool4-D06_2 missing in ITS
+ERROR: sample Pos_D09_2 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D11_2 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D11_3 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D11_4 has an underscore, this will cause amptk problems
+NOTICE: Skipping control Pos_D11_4, empty R1/R2
+MINOR WARNING: Control pool Pos_D11_4 or Pos-Pool3-D11-4 missing in ITS
+MINOR WARNING: Control pool Pos-9-1 or  missing in ITS
+MINOR WARNING: Control pool Pos-9-2 or  missing in ITS
+MINOR WARNING: Control pool Pos-9-3 or  missing in ITS
+MINOR WARNING: Control pool Pos-9-4 or  missing in ITS
+MINOR WARNING: Control pool Pos-9-5 or  missing in ITS
+MINOR WARNING: Control pool Pos-9-6 or  missing in ITS
+MINOR WARNING: Control pool Pos-9-7 or  missing in ITS
+MINOR WARNING: Control pool Pos-9-8 or  missing in ITS
+ERROR: cannot find R-T0-D072 FL ITS in used_samples.
+ERROR: cannot find R-T0-LB031 FL ITS in used_samples.
+ERROR: cannot find L-T1-D031 FL ITS in used_samples.
+ERROR: cannot find L-T1-SW51 FL ITS in used_samples.
+ERROR: cannot find S-T1-D012 FL ITS in used_samples.
+ERROR: cannot find S-T2-D141 FL ITS in used_samples.
+ERROR: cannot find Z-T2-S22 FL ITS in used_samples.
+ERROR: cannot find Z-T2-S41 FL ITS in used_samples.
+ERROR: cannot find Z-T2-S52 FL ITS in used_samples.
+ERROR: cannot find L-T3-LB052 FL ITS in used_samples.
+ERROR: cannot find L-T3-LB102 FL ITS in used_samples.
+ERROR: sample S-T0-CCC1_r1 has an underscore, this will cause amptk problems
+ERROR: sample S-T0-CCC1_r2 has an underscore, this will cause amptk problems
+ERROR: sample S-T0-CCC2_r1 has an underscore, this will cause amptk problems
+ERROR: sample S-T0-CCC2_r2 has an underscore, this will cause amptk problems
+ERROR: sample S-T0-CCC3_r1 has an underscore, this will cause amptk problems
+ERROR: sample S-T0-CCC3_r2 has an underscore, this will cause amptk problems
+ERROR: sample S-T0-CCC4_r1 has an underscore, this will cause amptk problems
+ERROR: sample S-T0-CCC4_r2 has an underscore, this will cause amptk problems
+ERROR: sample S-T0-CCC5_r1 has an underscore, this will cause amptk problems
+ERROR: sample S-T0-CCC5_r2 has an underscore, this will cause amptk problems
+NOTICE: Skipping L-T3-CCH3 16S CA, empty R1/R2
+ERROR: Missing files for sample Z-T3-CGH2R marker 16S in region CA
+  notfound  16S/Z-T3-CGH2R_NoCode_L001_R1_001.fastq.gz
+  notfound  16S/Z-T3-CGH2R_NoCode_L001_R2_001.fastq.gz
+  notfound  16S/Z-T3-CGH2R_NoCode_L001_R1_001.fastq.gz
+  notfound  16S/Z-T3-CGH2R_NoCode_L001_R2_001.fastq.gz
+NOTICE: Skipping Z-T3-CGH3 16S CA, empty R1/R2
+ERROR: sample Neg_D02 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D06 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D05 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D06 has an underscore, this will cause amptk problems
+ERROR: sample NAA_D01 has an underscore, this will cause amptk problems
+ERROR: sample NAA_D02 has an underscore, this will cause amptk problems
+ERROR: sample NAA_D03 has an underscore, this will cause amptk problems
+ERROR: sample NAA_D04 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D03 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D07 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D09 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D11 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D01 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D02 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D07 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D10 has an underscore, this will cause amptk problems
+NOTICE: Skipping control Pos_D10, empty R1/R2
+MINOR WARNING: Control pool Pos_D10 or Pos-Pool4-D10 missing in 16S
+ERROR: sample Neg_D01 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D10 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D08 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D11 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D04 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D05 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D08 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D12 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D13 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D03 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D04 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D09 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Neg-5-10 or Neg-Pool5-5-10 missing in 16S
+MINOR WARNING: Control pool Neg-5-12 or Neg-Pool5-5-12 missing in 16S
+MINOR WARNING: Control pool Neg-5-14 or Neg-Pool5-5-14 missing in 16S
+MINOR WARNING: Control pool Neg-5-2 or Neg-Pool5-5-2 missing in 16S
+MINOR WARNING: Control pool Neg-5-24 or Neg-Pool5-5-24 missing in 16S
+MINOR WARNING: Control pool Neg-5-25 or Neg-Pool5-5-25 missing in 16S
+MINOR WARNING: Control pool Neg-5-26 or Neg-Pool5-5-26 missing in 16S
+MINOR WARNING: Control pool Neg-5-27 or Neg-Pool5-5-27 missing in 16S
+MINOR WARNING: Control pool Neg-5-28 or Neg-Pool5-5-28 missing in 16S
+MINOR WARNING: Control pool Neg-5-29 or Neg-Pool5-5-29 missing in 16S
+MINOR WARNING: Control pool Neg-5-30 or Neg-Pool5-5-30 missing in 16S
+MINOR WARNING: Control pool Neg-5-31 or Neg-Pool5-5-31 missing in 16S
+MINOR WARNING: Control pool Neg-5-32 or Neg-Pool5-5-32 missing in 16S
+MINOR WARNING: Control pool Neg-5-37 or Neg-Pool5-5-37 missing in 16S
+MINOR WARNING: Control pool Neg-5-38 or Neg-Pool5-5-38 missing in 16S
+MINOR WARNING: Control pool Neg-5-39 or Neg-Pool5-5-39 missing in 16S
+MINOR WARNING: Control pool Neg-5-4 or Neg-Pool5-5-4 missing in 16S
+MINOR WARNING: Control pool Neg-5-40 or Neg-Pool5-5-40 missing in 16S
+MINOR WARNING: Control pool Neg-5-6 or Neg-Pool5-5-6 missing in 16S
+MINOR WARNING: Control pool Neg-5-8 or Neg-Pool5-5-8 missing in 16S
+MINOR WARNING: Control pool Neg-6-01 or Neg-Pool6-6-01 missing in 16S
+MINOR WARNING: Control pool Neg-6-02 or Neg-Pool6-6-02 missing in 16S
+MINOR WARNING: Control pool Neg-6-03 or Neg-Pool6-6-03 missing in 16S
+MINOR WARNING: Control pool Neg-6-04 or Neg-Pool6-6-04 missing in 16S
+MINOR WARNING: Control pool Neg-6-05 or Neg-Pool6-6-05 missing in 16S
+MINOR WARNING: Control pool Neg-6-06 or Neg-Pool6-6-06 missing in 16S
+MINOR WARNING: Control pool Neg-6-07 or Neg-Pool6-6-07 missing in 16S
+MINOR WARNING: Control pool Neg-6-08 or Neg-Pool6-6-08 missing in 16S
+MINOR WARNING: Control pool Neg-6-09 or Neg-Pool6-6-09 missing in 16S
+MINOR WARNING: Control pool Neg-6-10 or Neg-Pool6-6-10 missing in 16S
+MINOR WARNING: Control pool Neg-6-11 or Neg-Pool6-6-11 missing in 16S
+MINOR WARNING: Control pool Neg-6-12 or Neg-Pool6-6-12 missing in 16S
+MINOR WARNING: Control pool Neg-6-13 or Neg-Pool6-6-13 missing in 16S
+MINOR WARNING: Control pool Neg-6-14 or Neg-Pool6-6-14 missing in 16S
+MINOR WARNING: Control pool Neg-6-15 or Neg-Pool6-6-15 missing in 16S
+MINOR WARNING: Control pool Neg-6-16 or Neg-Pool6-6-16 missing in 16S
+MINOR WARNING: Control pool Neg-6-17 or Neg-Pool6-6-17 missing in 16S
+MINOR WARNING: Control pool Neg-6-18 or Neg-Pool6-6-18 missing in 16S
+MINOR WARNING: Control pool Neg-6-19 or Neg-Pool6-6-19 missing in 16S
+MINOR WARNING: Control pool Neg-6-20 or Neg-Pool6-6-20 missing in 16S
+MINOR WARNING: Control pool Neg-6-21 or Neg-Pool6-6-21 missing in 16S
+MINOR WARNING: Control pool Neg-6-22 or Neg-Pool6-6-22 missing in 16S
+MINOR WARNING: Control pool Neg-6-23 or Neg-Pool6-6-23 missing in 16S
+MINOR WARNING: Control pool Neg-6-24 or Neg-Pool6-6-24 missing in 16S
+MINOR WARNING: Control pool Neg-6-25 or Neg-Pool6-6-25 missing in 16S
+MINOR WARNING: Control pool Pos-5-10 or Pos-Pool5-5-10 missing in 16S
+MINOR WARNING: Control pool Pos-5-11 or Pos-Pool5-5-11 missing in 16S
+MINOR WARNING: Control pool Pos-5-12 or Pos-Pool5-5-12 missing in 16S
+MINOR WARNING: Control pool Pos-5-2 or Pos-Pool5-5-2 missing in 16S
+MINOR WARNING: Control pool Pos-5-4 or Pos-Pool5-5-4 missing in 16S
+MINOR WARNING: Control pool Pos-5-6 or Pos-Pool5-5-6 missing in 16S
+MINOR WARNING: Control pool Pos-6-01 or Pos-Pool6-6-01 missing in 16S
+MINOR WARNING: Control pool Pos-6-02 or Pos-Pool6-6-02 missing in 16S
+MINOR WARNING: Control pool Pos-6-03 or Pos-Pool6-6-03 missing in 16S
+MINOR WARNING: Control pool Pos-6-04 or Pos-Pool6-6-04 missing in 16S
+MINOR WARNING: Control pool Neg-7-10 or Neg-Pool7-7-10 missing in 16S
+MINOR WARNING: Control pool Neg-7-11 or Neg-Pool7-7-11 missing in 16S
+MINOR WARNING: Control pool Neg-7-12 or Neg-Pool7-7-12 missing in 16S
+MINOR WARNING: Control pool Neg-7-15 or Neg-Pool7-7-15 missing in 16S
+MINOR WARNING: Control pool Neg-7-16 or Neg-Pool7-7-16 missing in 16S
+MINOR WARNING: Control pool Neg-7-21 or Neg-Pool7-7-21 missing in 16S
+MINOR WARNING: Control pool Neg-7-22 or Neg-Pool7-7-22 missing in 16S
+MINOR WARNING: Control pool Neg-7-23 or Neg-Pool7-7-23 missing in 16S
+MINOR WARNING: Control pool Neg-7-24 or Neg-Pool7-7-24 missing in 16S
+NOTICE: Skipping control Neg-7-26, empty R1/R2
+MINOR WARNING: Control pool Neg-7-26 or Neg-Pool7-7-26 missing in 16S
+MINOR WARNING: Control pool Neg-7-27 or Neg-Pool7-7-27 missing in 16S
+MINOR WARNING: Control pool Neg-7-28 or Neg-Pool7-7-28 missing in 16S
+MINOR WARNING: Control pool Neg-7-30 or Neg-Pool7-7-30 missing in 16S
+MINOR WARNING: Control pool Neg-7-32 or Neg-Pool7-7-32 missing in 16S
+MINOR WARNING: Control pool Neg-7-34 or Neg-Pool7-7-34 missing in 16S
+MINOR WARNING: Control pool Neg-7-36 or Neg-Pool7-7-36 missing in 16S
+MINOR WARNING: Control pool Neg-7-38 or Neg-Pool7-7-38 missing in 16S
+NOTICE: Skipping control Neg-7-39, empty R1/R2
+MINOR WARNING: Control pool Neg-7-39 or Neg-Pool7-7-39 missing in 16S
+MINOR WARNING: Control pool Neg-7-40 or Neg-Pool7-7-40 missing in 16S
+MINOR WARNING: Control pool Neg-7-42 or Neg-Pool7-7-42 missing in 16S
+MINOR WARNING: Control pool Neg-7-44 or Neg-Pool7-7-44 missing in 16S
+MINOR WARNING: Control pool Neg-7-46 or Neg-Pool7-7-46 missing in 16S
+MINOR WARNING: Control pool Neg-7-48 or Neg-Pool7-7-48 missing in 16S
+MINOR WARNING: Control pool Neg-7-50 or Neg-Pool7-7-50 missing in 16S
+MINOR WARNING: Control pool Neg-7-52 or Neg-Pool7-7-52 missing in 16S
+MINOR WARNING: Control pool Neg-7-55 or Neg-Pool7-7-55 missing in 16S
+MINOR WARNING: Control pool Neg-7-56 or Neg-Pool7-7-56 missing in 16S
+MINOR WARNING: Control pool Neg-7-7 or Neg-Pool7-7-7 missing in 16S
+MINOR WARNING: Control pool Neg-7-8 or Neg-Pool7-7-8 missing in 16S
+MINOR WARNING: Control pool Neg-7-9 or Neg-Pool7-7-9 missing in 16S
+MINOR WARNING: Control pool Neg-8-8 or Neg-Pool8-8-8 missing in 16S
+MINOR WARNING: Control pool Pos-7-10 or Pos-Pool7-7-10 missing in 16S
+MINOR WARNING: Control pool Pos-7-11 or Pos-Pool7-7-11 missing in 16S
+MINOR WARNING: Control pool Pos-7-12 or Pos-Pool7-7-12 missing in 16S
+MINOR WARNING: Control pool Pos-7-14 or Pos-Pool7-7-14 missing in 16S
+MINOR WARNING: Control pool Pos-7-16 or Pos-Pool7-7-16 missing in 16S
+MINOR WARNING: Control pool Pos-7-18 or Pos-Pool7-7-18 missing in 16S
+MINOR WARNING: Control pool Pos-7-4 or Pos-Pool7-7-4 missing in 16S
+MINOR WARNING: Control pool Pos-7-5 or Pos-Pool7-7-5 missing in 16S
+MINOR WARNING: Control pool Pos-7-6 or Pos-Pool7-7-6 missing in 16S
+MINOR WARNING: Control pool Pos-8-1 or  missing in 16S
+MINOR WARNING: Control pool Pos-8-2 or  missing in 16S
+MINOR WARNING: Control pool Pos-8-3 or  missing in 16S
+MINOR WARNING: Control pool Pos-8-4 or  missing in 16S
+ERROR: sample Neg_D14 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D15 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P01 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P02 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P03 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P04 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P05 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P06 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P07 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P08 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P09 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P10 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P11 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P12 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P13c has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Neg_P13c or Neg-Pool3-P13c missing in 16S
+ERROR: sample Neg_P14 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P15 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P16 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P17 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Neg-5-41 or Neg-Pool5-5-41 missing in 16S
+MINOR WARNING: Control pool Neg-9-1 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-10 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-11 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-12 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-13 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-14 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-15 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-16 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-17 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-18 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-2 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-3 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-4 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-5 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-6 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-7 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-8 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-9 or  missing in 16S
+ERROR: sample Pos_D02_2 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D03_2 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D05_2 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D05_3 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D06_2 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D09_2 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D11_2 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Pos_D11_2 or Pos-Pool4-D11_2 missing in 16S
+ERROR: sample Pos_D11_3 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Pos_D11_3 or Pos-Pool2-D11-3 missing in 16S
+ERROR: sample Pos_D11_4 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Pos_D11_4 or Pos-Pool3-D11-4 missing in 16S
+MINOR WARNING: Control pool Pos-9-1 or  missing in 16S
+MINOR WARNING: Control pool Pos-9-2 or  missing in 16S
+MINOR WARNING: Control pool Pos-9-3 or  missing in 16S
+MINOR WARNING: Control pool Pos-9-4 or  missing in 16S
+MINOR WARNING: Control pool Pos-9-5 or  missing in 16S
+MINOR WARNING: Control pool Pos-9-6 or  missing in 16S
+MINOR WARNING: Control pool Pos-9-7 or  missing in 16S
+MINOR WARNING: Control pool Pos-9-8 or  missing in 16S
+ERROR: cannot find L-T3-CCH3 CA 16S in used_samples.
+ERROR: cannot find Z-T3-CGH2R CA 16S in used_samples.
+ERROR: cannot find Z-T3-CGH3 CA 16S in used_samples.
+NOTICE: Skipping L-T1-SW12 16S FL, empty R1/R2
+NOTICE: Skipping L-T1-SW33 16S FL, empty R1/R2
+NOTICE: Skipping L-T1-SW64 16S FL, empty R1/R2
+ERROR: Missing files for sample S-T1-D012 marker 16S in region FL
+  notfound  16S/S-T1-D012_NoCode_L001_R1_001.fastq.gz
+  notfound  16S/S-T1-D012_NoCode_L001_R2_001.fastq.gz
+  notfound  16S/_NoCode_L001_R1_001.fastq.gz
+  notfound  16S/_NoCode_L001_R2_001.fastq.gz
+NOTICE: Skipping Z-T2-S52 16S FL, empty R1/R2
+NOTICE: Skipping L-T3-LB051 16S FL, empty R1/R2
+NOTICE: Skipping L-T3-LB052 16S FL, empty R1/R2
+NOTICE: Skipping L-T3-LB081 16S FL, empty R1/R2
+NOTICE: Skipping L-T3-LB082 16S FL, empty R1/R2
+NOTICE: Skipping L-T3-LB121 16S FL, empty R1/R2
+NOTICE: Skipping L-T3-LB122 16S FL, empty R1/R2
+ERROR: Missing files for sample R-T4-LB082 marker 16S in region FL
+  notfound  16S/R-T4-LB082_NoCode_L001_R1_001.fastq.gz
+  notfound  16S/R-T4-LB082_NoCode_L001_R2_001.fastq.gz
+  notfound  16S/_NoCode_L001_R1_001.fastq.gz
+  notfound  16S/_NoCode_L001_R2_001.fastq.gz
+ERROR: sample Neg_D02 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D06 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D05 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D06 has an underscore, this will cause amptk problems
+ERROR: sample NAA_D01 has an underscore, this will cause amptk problems
+ERROR: sample NAA_D02 has an underscore, this will cause amptk problems
+ERROR: sample NAA_D03 has an underscore, this will cause amptk problems
+ERROR: sample NAA_D04 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D03 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D07 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D09 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D11 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D01 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D02 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D07 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D10 has an underscore, this will cause amptk problems
+NOTICE: Skipping control Pos_D10, empty R1/R2
+MINOR WARNING: Control pool Pos_D10 or Pos-Pool4-D10 missing in 16S
+ERROR: sample Neg_D01 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D10 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D08 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D11 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D04 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D05 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D08 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D12 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D13 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D03 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D04 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D09 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Neg-5-10 or Neg-Pool5-5-10 missing in 16S
+MINOR WARNING: Control pool Neg-5-12 or Neg-Pool5-5-12 missing in 16S
+MINOR WARNING: Control pool Neg-5-14 or Neg-Pool5-5-14 missing in 16S
+MINOR WARNING: Control pool Neg-5-2 or Neg-Pool5-5-2 missing in 16S
+MINOR WARNING: Control pool Neg-5-24 or Neg-Pool5-5-24 missing in 16S
+MINOR WARNING: Control pool Neg-5-25 or Neg-Pool5-5-25 missing in 16S
+MINOR WARNING: Control pool Neg-5-26 or Neg-Pool5-5-26 missing in 16S
+MINOR WARNING: Control pool Neg-5-27 or Neg-Pool5-5-27 missing in 16S
+MINOR WARNING: Control pool Neg-5-28 or Neg-Pool5-5-28 missing in 16S
+MINOR WARNING: Control pool Neg-5-29 or Neg-Pool5-5-29 missing in 16S
+MINOR WARNING: Control pool Neg-5-30 or Neg-Pool5-5-30 missing in 16S
+MINOR WARNING: Control pool Neg-5-31 or Neg-Pool5-5-31 missing in 16S
+MINOR WARNING: Control pool Neg-5-32 or Neg-Pool5-5-32 missing in 16S
+MINOR WARNING: Control pool Neg-5-37 or Neg-Pool5-5-37 missing in 16S
+MINOR WARNING: Control pool Neg-5-38 or Neg-Pool5-5-38 missing in 16S
+MINOR WARNING: Control pool Neg-5-39 or Neg-Pool5-5-39 missing in 16S
+MINOR WARNING: Control pool Neg-5-4 or Neg-Pool5-5-4 missing in 16S
+MINOR WARNING: Control pool Neg-5-40 or Neg-Pool5-5-40 missing in 16S
+MINOR WARNING: Control pool Neg-5-6 or Neg-Pool5-5-6 missing in 16S
+MINOR WARNING: Control pool Neg-5-8 or Neg-Pool5-5-8 missing in 16S
+MINOR WARNING: Control pool Neg-6-01 or Neg-Pool6-6-01 missing in 16S
+MINOR WARNING: Control pool Neg-6-02 or Neg-Pool6-6-02 missing in 16S
+MINOR WARNING: Control pool Neg-6-03 or Neg-Pool6-6-03 missing in 16S
+MINOR WARNING: Control pool Neg-6-04 or Neg-Pool6-6-04 missing in 16S
+MINOR WARNING: Control pool Neg-6-05 or Neg-Pool6-6-05 missing in 16S
+MINOR WARNING: Control pool Neg-6-06 or Neg-Pool6-6-06 missing in 16S
+MINOR WARNING: Control pool Neg-6-07 or Neg-Pool6-6-07 missing in 16S
+MINOR WARNING: Control pool Neg-6-08 or Neg-Pool6-6-08 missing in 16S
+MINOR WARNING: Control pool Neg-6-09 or Neg-Pool6-6-09 missing in 16S
+MINOR WARNING: Control pool Neg-6-10 or Neg-Pool6-6-10 missing in 16S
+MINOR WARNING: Control pool Neg-6-11 or Neg-Pool6-6-11 missing in 16S
+MINOR WARNING: Control pool Neg-6-12 or Neg-Pool6-6-12 missing in 16S
+MINOR WARNING: Control pool Neg-6-13 or Neg-Pool6-6-13 missing in 16S
+MINOR WARNING: Control pool Neg-6-14 or Neg-Pool6-6-14 missing in 16S
+MINOR WARNING: Control pool Neg-6-15 or Neg-Pool6-6-15 missing in 16S
+MINOR WARNING: Control pool Neg-6-16 or Neg-Pool6-6-16 missing in 16S
+MINOR WARNING: Control pool Neg-6-17 or Neg-Pool6-6-17 missing in 16S
+MINOR WARNING: Control pool Neg-6-18 or Neg-Pool6-6-18 missing in 16S
+MINOR WARNING: Control pool Neg-6-19 or Neg-Pool6-6-19 missing in 16S
+MINOR WARNING: Control pool Neg-6-20 or Neg-Pool6-6-20 missing in 16S
+MINOR WARNING: Control pool Neg-6-21 or Neg-Pool6-6-21 missing in 16S
+MINOR WARNING: Control pool Neg-6-22 or Neg-Pool6-6-22 missing in 16S
+MINOR WARNING: Control pool Neg-6-23 or Neg-Pool6-6-23 missing in 16S
+MINOR WARNING: Control pool Neg-6-24 or Neg-Pool6-6-24 missing in 16S
+MINOR WARNING: Control pool Neg-6-25 or Neg-Pool6-6-25 missing in 16S
+MINOR WARNING: Control pool Pos-5-10 or Pos-Pool5-5-10 missing in 16S
+MINOR WARNING: Control pool Pos-5-11 or Pos-Pool5-5-11 missing in 16S
+MINOR WARNING: Control pool Pos-5-12 or Pos-Pool5-5-12 missing in 16S
+MINOR WARNING: Control pool Pos-5-2 or Pos-Pool5-5-2 missing in 16S
+MINOR WARNING: Control pool Pos-5-4 or Pos-Pool5-5-4 missing in 16S
+MINOR WARNING: Control pool Pos-5-6 or Pos-Pool5-5-6 missing in 16S
+MINOR WARNING: Control pool Pos-6-01 or Pos-Pool6-6-01 missing in 16S
+MINOR WARNING: Control pool Pos-6-02 or Pos-Pool6-6-02 missing in 16S
+MINOR WARNING: Control pool Pos-6-03 or Pos-Pool6-6-03 missing in 16S
+MINOR WARNING: Control pool Pos-6-04 or Pos-Pool6-6-04 missing in 16S
+MINOR WARNING: Control pool Neg-7-10 or Neg-Pool7-7-10 missing in 16S
+MINOR WARNING: Control pool Neg-7-11 or Neg-Pool7-7-11 missing in 16S
+MINOR WARNING: Control pool Neg-7-12 or Neg-Pool7-7-12 missing in 16S
+MINOR WARNING: Control pool Neg-7-15 or Neg-Pool7-7-15 missing in 16S
+MINOR WARNING: Control pool Neg-7-16 or Neg-Pool7-7-16 missing in 16S
+MINOR WARNING: Control pool Neg-7-21 or Neg-Pool7-7-21 missing in 16S
+MINOR WARNING: Control pool Neg-7-22 or Neg-Pool7-7-22 missing in 16S
+MINOR WARNING: Control pool Neg-7-23 or Neg-Pool7-7-23 missing in 16S
+MINOR WARNING: Control pool Neg-7-24 or Neg-Pool7-7-24 missing in 16S
+NOTICE: Skipping control Neg-7-26, empty R1/R2
+MINOR WARNING: Control pool Neg-7-26 or Neg-Pool7-7-26 missing in 16S
+MINOR WARNING: Control pool Neg-7-27 or Neg-Pool7-7-27 missing in 16S
+MINOR WARNING: Control pool Neg-7-28 or Neg-Pool7-7-28 missing in 16S
+MINOR WARNING: Control pool Neg-7-30 or Neg-Pool7-7-30 missing in 16S
+MINOR WARNING: Control pool Neg-7-32 or Neg-Pool7-7-32 missing in 16S
+MINOR WARNING: Control pool Neg-7-34 or Neg-Pool7-7-34 missing in 16S
+MINOR WARNING: Control pool Neg-7-36 or Neg-Pool7-7-36 missing in 16S
+MINOR WARNING: Control pool Neg-7-38 or Neg-Pool7-7-38 missing in 16S
+NOTICE: Skipping control Neg-7-39, empty R1/R2
+MINOR WARNING: Control pool Neg-7-39 or Neg-Pool7-7-39 missing in 16S
+MINOR WARNING: Control pool Neg-7-40 or Neg-Pool7-7-40 missing in 16S
+MINOR WARNING: Control pool Neg-7-42 or Neg-Pool7-7-42 missing in 16S
+MINOR WARNING: Control pool Neg-7-44 or Neg-Pool7-7-44 missing in 16S
+MINOR WARNING: Control pool Neg-7-46 or Neg-Pool7-7-46 missing in 16S
+MINOR WARNING: Control pool Neg-7-48 or Neg-Pool7-7-48 missing in 16S
+MINOR WARNING: Control pool Neg-7-50 or Neg-Pool7-7-50 missing in 16S
+MINOR WARNING: Control pool Neg-7-52 or Neg-Pool7-7-52 missing in 16S
+MINOR WARNING: Control pool Neg-7-55 or Neg-Pool7-7-55 missing in 16S
+MINOR WARNING: Control pool Neg-7-56 or Neg-Pool7-7-56 missing in 16S
+MINOR WARNING: Control pool Neg-7-7 or Neg-Pool7-7-7 missing in 16S
+MINOR WARNING: Control pool Neg-7-8 or Neg-Pool7-7-8 missing in 16S
+MINOR WARNING: Control pool Neg-7-9 or Neg-Pool7-7-9 missing in 16S
+MINOR WARNING: Control pool Neg-8-8 or Neg-Pool8-8-8 missing in 16S
+MINOR WARNING: Control pool Pos-7-10 or Pos-Pool7-7-10 missing in 16S
+MINOR WARNING: Control pool Pos-7-11 or Pos-Pool7-7-11 missing in 16S
+MINOR WARNING: Control pool Pos-7-12 or Pos-Pool7-7-12 missing in 16S
+MINOR WARNING: Control pool Pos-7-14 or Pos-Pool7-7-14 missing in 16S
+MINOR WARNING: Control pool Pos-7-16 or Pos-Pool7-7-16 missing in 16S
+MINOR WARNING: Control pool Pos-7-18 or Pos-Pool7-7-18 missing in 16S
+MINOR WARNING: Control pool Pos-7-4 or Pos-Pool7-7-4 missing in 16S
+MINOR WARNING: Control pool Pos-7-5 or Pos-Pool7-7-5 missing in 16S
+MINOR WARNING: Control pool Pos-7-6 or Pos-Pool7-7-6 missing in 16S
+MINOR WARNING: Control pool Pos-8-1 or  missing in 16S
+MINOR WARNING: Control pool Pos-8-2 or  missing in 16S
+MINOR WARNING: Control pool Pos-8-3 or  missing in 16S
+MINOR WARNING: Control pool Pos-8-4 or  missing in 16S
+ERROR: sample Neg_D14 has an underscore, this will cause amptk problems
+ERROR: sample Neg_D15 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P01 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P02 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P03 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P04 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P05 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P06 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P07 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P08 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P09 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P10 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P11 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P12 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P13c has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Neg_P13c or Neg-Pool3-P13c missing in 16S
+ERROR: sample Neg_P14 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P15 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P16 has an underscore, this will cause amptk problems
+ERROR: sample Neg_P17 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Neg-5-41 or Neg-Pool5-5-41 missing in 16S
+MINOR WARNING: Control pool Neg-9-1 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-10 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-11 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-12 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-13 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-14 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-15 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-16 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-17 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-18 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-2 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-3 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-4 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-5 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-6 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-7 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-8 or  missing in 16S
+MINOR WARNING: Control pool Neg-9-9 or  missing in 16S
+ERROR: sample Pos_D02_2 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D03_2 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D05_2 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D05_3 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D06_2 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D09_2 has an underscore, this will cause amptk problems
+ERROR: sample Pos_D11_2 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Pos_D11_2 or Pos-Pool4-D11_2 missing in 16S
+ERROR: sample Pos_D11_3 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Pos_D11_3 or Pos-Pool2-D11-3 missing in 16S
+ERROR: sample Pos_D11_4 has an underscore, this will cause amptk problems
+MINOR WARNING: Control pool Pos_D11_4 or Pos-Pool3-D11-4 missing in 16S
+MINOR WARNING: Control pool Pos-9-1 or  missing in 16S
+MINOR WARNING: Control pool Pos-9-2 or  missing in 16S
+MINOR WARNING: Control pool Pos-9-3 or  missing in 16S
+MINOR WARNING: Control pool Pos-9-4 or  missing in 16S
+MINOR WARNING: Control pool Pos-9-5 or  missing in 16S
+MINOR WARNING: Control pool Pos-9-6 or  missing in 16S
+MINOR WARNING: Control pool Pos-9-7 or  missing in 16S
+MINOR WARNING: Control pool Pos-9-8 or  missing in 16S
+ERROR: cannot find L-T1-SW12 FL 16S in used_samples.
+ERROR: cannot find L-T1-SW33 FL 16S in used_samples.
+ERROR: cannot find L-T1-SW64 FL 16S in used_samples.
+ERROR: cannot find S-T1-D012 FL 16S in used_samples.
+ERROR: cannot find Z-T2-S52 FL 16S in used_samples.
+ERROR: cannot find L-T3-LB051 FL 16S in used_samples.
+ERROR: cannot find L-T3-LB052 FL 16S in used_samples.
+ERROR: cannot find L-T3-LB081 FL 16S in used_samples.
+ERROR: cannot find L-T3-LB082 FL 16S in used_samples.
+ERROR: cannot find L-T3-LB121 FL 16S in used_samples.
+ERROR: cannot find L-T3-LB122 FL 16S in used_samples.
+ERROR: cannot find R-T4-LB082 FL 16S in used_samples.
+
+WARNING: Some metadata entries were not used:
+  Unused: L-T3-LB052
+  Unused: Neg-5-24
+  Unused: Neg-5-27
+  Unused: Neg-5-28
+  Unused: Neg-5-29
+  Unused: Neg-5-40
+  Unused: Neg-5-41
+  Unused: Neg-6-03
+  Unused: Neg-6-04
+  Unused: Neg-6-08
+  Unused: Neg-6-11
+  Unused: Neg-7-15
+  Unused: Neg-7-26
+  Unused: Neg-7-28
+  Unused: Neg-7-32
+  Unused: Neg-7-39
+  Unused: Neg-7-40
+  Unused: Neg-9-1
+  Unused: Neg-9-10
+  Unused: Neg-9-11
+  Unused: Neg-9-12
+  Unused: Neg-9-13
+  Unused: Neg-9-14
+  Unused: Neg-9-15
+  Unused: Neg-9-16
+  Unused: Neg-9-17
+  Unused: Neg-9-18
+  Unused: Neg-9-2
+  Unused: Neg-9-3
+  Unused: Neg-9-4
+  Unused: Neg-9-5
+  Unused: Neg-9-6
+  Unused: Neg-9-7
+  Unused: Neg-9-8
+  Unused: Neg-9-9
+  Unused: Pos-7-14
+  Unused: Pos-8-1
+  Unused: Pos-8-2
+  Unused: Pos-8-3
+  Unused: Pos-8-4
+  Unused: Pos-9-1
+  Unused: Pos-9-2
+  Unused: Pos-9-3
+  Unused: Pos-9-4
+  Unused: Pos-9-5
+  Unused: Pos-9-6
+  Unused: Pos-9-7
+  Unused: Pos-9-8
+  Unused: Pos_D11_4
+  Unused: S-T1-D012
+  Unused: Z-T2-S52
