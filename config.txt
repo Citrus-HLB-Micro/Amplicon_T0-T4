@@ -1,0 +1,4 @@
+FASTQSOURCE=../../data/Years_T0-T4
+METADATA=lib/metadata_20260430.tsv
+#This metadata sheet includes all samples - all FixSampleID names are unique. 
+#Different metadata sheet "metadata_20250923_rm-dupl.tsv" has repeated samples removed randomly.
